@@ -34,7 +34,8 @@ Together, the team worked on a **comprehensive territorial planning and manageme
 - **Promotional Video:** [Watch here](https://drive.google.com/file/d/1wix4N9OxaBwsEwP9XmKmLEd4AVyGdJKP/view?usp=drive_link)  
 - **Presentation Video:** [Watch here](https://drive.google.com/file/d/18X0CHsbsSZd34j4VD7nxRi9gY0cfYZO_/view?usp=sharing)  
 - **Slides (PDF):** [Download here](https://drive.google.com/file/d/1CwFu-e4DKgX7-JrtG7A80ExAWAQZk4Iu/view?usp=sharing)  
-- **Project Poster:** [View here](https://drive.google.com/file/d/1mcmxgqdge8nVCzlOhcF72lHTQDVeR0I4/view?usp=sharing) 
+- **Project Poster:** [View here](https://drive.google.com/file/d/1mcmxgqdge8nVCzlOhcF72lHTQDVeR0I4/view?usp=sharing)
+
 (Unfortunately, previously hosted on Google Cloud; the free tier license was only for the duration of the project creation and presentation, so it is no longer active)
 
 ---
